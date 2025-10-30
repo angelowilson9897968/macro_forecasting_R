@@ -1,0 +1,10 @@
+# R Packages Required
+forecast
+ggplot2
+tseries
+dplyr
+lubridate
+readr
+knitr
+kableExtra
+fpp3
