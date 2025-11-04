@@ -1,10 +1,10 @@
-# R Packages Required
-forecast
-ggplot2
-tseries
-dplyr
-lubridate
-readr
-knitr
-kableExtra
-fpp3
+## Requirements
+- R (>= 4.0)
+- Packages: `readr`, `dplyr`, `lubridate`, `forecast`, `ggplot2`, `tseries`, `xts`, `zoo`
+- Optional: `rugarch` (for GARCH modeling)
+
+Install packages from R:
+```r
+install.packages(c("readr","dplyr","lubridate","forecast","ggplot2","tseries","xts","zoo"))
+# rugarch for GARCH: install only if needed
+# install.packages("rugarch")
